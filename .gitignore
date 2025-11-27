@@ -1,0 +1,147 @@
+# -----------------------------
+# Global
+# -----------------------------
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.*        # .env.local, .env.prod, etc
+!.env.example # Keep example env files
+
+# Node modules
+node_modules/
+**/node_modules/
+
+# Build output
+dist/
+build/
+out/
+.next/
+.vercel/
+coverage/
+tmp/
+temp/
+
+# Cache
+.npm/
+.eslintcache
+.cache/
+.parcel-cache/
+vite-cache/
+.next/cache/
+.pnp.*
+.pnp
+.pnpm-store/
+
+# TypeScript
+*.tsbuildinfo
+
+# -----------------------------
+# Backend (Node + Express + Prisma)
+# -----------------------------
+
+backend/node_modules/
+backend/dist/
+backend/build/
+backend/coverage/
+backend/.cache/
+backend/*.sqlite  # if local sqlite ever used for tests
+
+# Prisma specific
+backend/prisma/dev.db
+backend/prisma/dev.db-journal
+backend/prisma/*.db
+backend/prisma/migrations/*/migration.sql-journal
+
+# Logs
+backend/logs/
+backend/*.log
+
+# -----------------------------
+# Frontend (React + TS + Tailwind)
+# -----------------------------
+
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.next/
+frontend/.cache/
+frontend/.turbo/
+frontend/*.log
+
+# Vercel
+frontend/.vercel/
+
+# Tailwind JIT temp files
+frontend/.tailwindcache/
+
+# -----------------------------
+# Docker & Containers
+# -----------------------------
+
+/docker/mysql/
+/docker/redis/
+/docker/rabbitmq/
+docker-data/
+mysql-data/
+redis-data/
+rabbitmq-data/
+
+# Local DB mounts
+*.pid
+*.pid.lock
+
+# -----------------------------
+# IDE / Editor
+# -----------------------------
+
+.vscode/
+.vscode/*
+!.vscode/settings.json     # if you want shared workspace settings
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# JetBrains
+.idea/
+*.iml
+
+# -----------------------------
+# Misc
+# -----------------------------
+
+# Generated files
+*.pem
+*.key
+*.crt
+
+# Output bundles
+*.tgz
+
+# Lock files (optional based on preference)
+# Uncomment if using a single lock file at root instead
+# backend/package-lock.json
+# frontend/package-lock.json
+
+# Storybook (if added later)
+.storybook-out/
+storybook-static/
+
+# Cypress / Playwright
+cypress/videos/
+cypress/screenshots/
+.playwright/
